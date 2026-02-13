@@ -1,0 +1,92 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="2025 AI 论文总结">
+  <span class="badge">📚 2025 AI 论文总结</span>
+  <h1>三篇顶级 AI 论文概览</h1>
+  <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+    使用 Paper Skill 对 Nature、Science 顶级期刊的三篇突破性 AI 论文进行总结。
+  </p>
+
+  <div class="card">
+    <h2>1. Scaling Law of LLMs: 大模型进入"密度时代"</h2>
+    <div class="meta">Nature Machine Intelligence | 清华大学团队</div>
+    
+    <h3 style="margin-top: 1.5rem;">核心发现</h3>
+    <ul style="line-height: 2; margin-left: 1.5rem;">
+      <li>提出了 <strong>Scaling Law of LLMs（大模型缩放法则）</strong></li>
+      <li>大模型性能增长遵循 <strong>密度法则</strong> —— 参数密度提升比单纯堆叠规模更有效</li>
+      <li>"百日进化"现象：模型在特定训练阶段会出现能力跃迁</li>
+      <li>打破传统认知，<strong>效率优于规模</strong> 将成为新范式</li>
+    </ul>
+
+    <h3 style="margin-top: 1.5rem;">影响</h3>
+    <p>为大模型训练提供了新的理论指导，未来可能看到更小但更高效的模型。</p>
+    <div class="meta"><a href="https://arxiv.org/abs/2412.04315" target="_blank">arXiv:2412.04315 →</a></div>
+  </div>
+
+  <div class="card">
+    <h2>2. AI for Science 2025</h2>
+    <div class="meta">Nature | AI 驱动的科学发现范式转移</div>
+    
+    <h3 style="margin-top: 1.5rem;">核心内容</h3>
+    <ul style="line-height: 2; margin-left: 1.5rem;">
+      <li><strong>跨学科渗透</strong>：从药物发现到天体物理，AI 成为通用研究工具</li>
+      <li><strong>生成式 AI 的突破</strong>：能够设计新分子、预测材料特性</li>
+      <li><strong>可验证性要求</strong>：强调 AI 驱动的发现必须有可复现的数据和方法</li>
+    </ul>
+
+    <h3 style="margin-top: 1.5rem;">代表成果</h3>
+    <ul style="line-height: 2; margin-left: 1.5rem;">
+      <li>AI 设计的抗体药物进入临床试验</li>
+      <li>天文学家用 AI 捕捉宇宙事件，准确率超越传统方法</li>
+    </ul>
+    <div class="meta"><a href="https://www.nature.com/articles/d42473-025-00161-3" target="_blank">Nature →</a></div>
+  </div>
+
+  <div class="card">
+    <h2>3. AI-enabled scientific revolution</h2>
+    <div class="meta">Nature | 2025年8月发表</div>
+    
+    <h3 style="margin-top: 1.5rem;">核心观点</h3>
+    <ul style="line-height: 2; margin-left: 1.5rem;">
+      <li><strong>研究范式变革</strong>：从假设驱动转向数据驱动</li>
+      <li><strong>社会影响</strong>：AI 加速发现的同时带来伦理挑战</li>
+      <li><strong>开放科学</strong>：AI 工具的民主化让更多研究者受益</li>
+    </ul>
+    <div class="meta"><a href="https://www.nature.com/articles/s44387-025-00018-6" target="_blank">Nature →</a></div>
+  </div>
+
+  <div class="card">
+    <h2>2025 AI 研究趋势总结</h2>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><strong>趋势</strong></td>
+        <td style="padding: 10px;"><strong>描述</strong></td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">AI for Science</td>
+        <td style="padding: 10px;">AI 成为科学发现的通用工具</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">效率优于规模</td>
+        <td style="padding: 10px;">Scaling Law 推动高效模型设计</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">可解释 AI (XAI)</td>
+        <td style="padding: 10px;">医疗、脑科学等领域的可解释性需求</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">具身智能</td>
+        <td style="padding: 10px;">新型计算架构，AI 与物理世界交互</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">Agent AI</td>
+        <td style="padding: 10px;">自主 AI 系统，从工具走向合作者</td>
+      </tr>
+    </table>
+  </div>
+
+  <a href="/" style="display: inline-block; margin-top: 1rem;">← 返回首页</a>
+</Layout>

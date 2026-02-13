@@ -1,0 +1,61 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Paper Skill">
+  <span class="badge">📄 Paper Skill</span>
+  <h1>学术论文 AI 助手</h1>
+  <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+    处理学术论文的 Claude Code 技能，支持 PDF/DOCX 论文的摘要、分析和问答。
+  </p>
+
+  <div class="card">
+    <h2>✨ 功能特性</h2>
+    <ul style="line-height: 2; margin-left: 1.5rem;">
+      <li><strong>论文摘要</strong>：生成一句话、段落或多章节摘要</li>
+      <li><strong>章节解释</strong>：解释方法、实验、图表等</li>
+      <li><strong>论文对比</strong>：多篇论文的对比分析</li>
+      <li><strong>笔记/大纲</strong>：生成学习笔记或幻灯片大纲</li>
+      <li><strong>基于论文问答</strong>：基于论文内容回答问题</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🔄 递归升级系统</h2>
+    <p>本技能包含自动化的递归升级机制，保持与最新 API 同步：</p>
+    <pre style="background: var(--bg-secondary); padding: 15px; border-radius: 8px; overflow-x: auto;">Monitor → Research → Verify → Report
+         ↓
+      Update (当有变更时)</pre>
+    <div class="meta">路径: <code>D:/skills/skills/paper/</code></div>
+  </div>
+
+  <div class="card">
+    <h2>📂 目录结构</h2>
+    <pre style="background: var(--bg-secondary); padding: 15px; border-radius: 8px; overflow-x: auto; font-size: 0.85rem;">paper/
+├── SKILL.md              # 主技能文档
+├── state.json            # 版本和状态跟踪
+├── agent/                # 自我升级代理
+│   ├── research-agent.ts  # 研究 API 变化
+│   ├── update-agent.ts    # 应用变更
+│   └── report-agent.ts   # 生成每日报告
+├── scripts/              # 验证和监控
+│   ├── verify.sh
+│   └── monitor.sh
+└── reports/              # 每日维护报告</pre>
+  </div>
+
+  <div class="card">
+    <h2>🚀 本地运行升级</h2>
+    <pre style="background: var(--bg-secondary); padding: 15px; border-radius: 8px;"># 完整升级流程
+cd D:/skills/skills/paper
+bash scripts/monitor.sh
+
+# 单独运行各步骤
+cd D:/skills/skills/paper/agent
+tsx research-agent.ts  # 研究 API 变化
+tsx update-agent.ts    # 应用变更报告
+tsx report-agent.ts   # 生成报告</pre>
+  </div>
+
+  <a href="/" style="display: inline-block; margin-top: 1rem;">← 返回首页</a>
+</Layout>

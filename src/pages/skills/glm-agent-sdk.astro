@@ -1,0 +1,135 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="GLM Agent SDK Skill">
+  <span class="badge">🤖 GLM Agent SDK</span>
+  <h1>GLM Agent SDK 参考</h1>
+  <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+    完整的 TypeScript SDK 参考，支持 query、hooks、subagents、MCP、permissions、sandbox、structured outputs、sessions 等功能。
+  </p>
+
+  <div class="card">
+    <h2>📦 核心概念速览</h2>
+
+    <h3>1. 三大核心 API</h3>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>query()</code></td>
+        <td style="padding: 10px;">主查询入口，返回 AsyncGenerator</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>tool()</code></td>
+        <td style="padding: 10px;">创建类型安全的 MCP 工具定义</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>createSdkMcpServer()</code></td>
+        <td style="padding: 10px;">创建进程内 MCP 服务器</td>
+      </tr>
+    </table>
+
+    <h3 style="margin-top: 2rem;">2. 6 种权限模式</h3>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>default</code></td>
+        <td style="padding: 10px;">每次操作提示用户</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>acceptEdits</code></td>
+        <td style="padding: 10px;">自动允许文件编辑，其他提示</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>bypassPermissions</code></td>
+        <td style="padding: 10px;">跳过所有提示</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>plan</code></td>
+        <td style="padding: 10px;">只读规划模式</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>delegate</code></td>
+        <td style="padding: 10px;">委托给处理器</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><code>dontAsk</code></td>
+        <td style="padding: 10px;">不提示，未预授权则拒绝</td>
+      </tr>
+    </table>
+
+    <h3 style="margin-top: 2rem;">3. 15 种消息类型</h3>
+    <p style="color: var(--text-secondary);">核心: assistant, user, result, system(init), stream_event, compact_boundary</p>
+    <p style="color: var(--text-secondary);">状态: status, tool_progress, tool_use_summary, auth_status</p>
+    <p style="color: var(--text-secondary);">Hook: hook_started, hook_progress, hook_response</p>
+    <p style="color: var(--text-secondary);">任务: task_notification, files_persisted</p>
+
+    <h3 style="margin-top: 2rem;">4. 15 个 Hook 事件</h3>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 8px;"><code>Setup</code></td>
+        <td style="padding: 8px;">初始化/维护时</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 8px;"><code>PreToolUse</code></td>
+        <td style="padding: 8px;">工具执行前</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 8px;"><code>PostToolUse</code></td>
+        <td style="padding: 8px;">工具执行后</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 8px;"><code>UserPromptSubmit</code></td>
+        <td style="padding: 8px;">收到用户提示</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 8px;"><code>SessionStart/End</code></td>
+        <td style="padding: 8px;">会话开始/结束</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 8px;"><code>SubagentStart/Stop</code></td>
+        <td style="padding: 8px;">子代理启动/结束</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>🔄 递归升级系统</h2>
+    <p><strong>来源</strong>: <a href="https://github.com/xiaolai/claude-agent-sdk-skill-autoupdated" target="_blank">xiaolai/claude-agent-sdk-skill-autoupdated</a></p>
+    <p style="margin-top: 1rem;">这是笑来老师维护的自更新 SDK 技能，通过 GitHub Actions 每日自动运行：</p>
+    <ul style="line-height: 2; margin-left: 1.5rem; margin-top: 1rem;">
+      <li><strong>Monitor</strong>: 检测 npm registry + GitHub 版本变化</li>
+      <li><strong>Update Agent</strong>: 版本变化时更新所有文件 (~$1)</li>
+      <li><strong>Research Agent</strong>: 审计 API + 研究 GitHub issues (~$3)</li>
+      <li><strong>Verify</strong>: 确定性检查</li>
+      <li><strong>Mending Agent</strong>: 修复验证失败 (~$0.50)</li>
+    </ul>
+    <div class="meta">版本: v0.2.39 | 本地路径: <code>C:/Users/rujia/.claude/skills/glm-agent-sdk</code></div>
+  </div>
+
+  <div class="card">
+    <h2>📚 常见坑点</h2>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;"><strong>#</strong></td>
+        <td style="padding: 10px;"><strong>问题</strong></td>
+        <td style="padding: 10px;"><strong>解决</strong></td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">#3</td>
+        <td style="padding: 10px;">MCP 配置缺 <code>type</code> 字段</td>
+        <td style="padding: 10px;">HTTP 加 <code>type:"http"</code>，SSE 加 <code>type:"sse"</code></td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">#12</td>
+        <td style="padding: 10px;"><code>permissionDecision:'deny'</code> 导致 API 400</td>
+        <td style="padding: 10px;">用 <code>'allow'</code> + 修改 input 代替</td>
+      </tr>
+      <tr style="border-bottom: 1px solid var(--border);">
+        <td style="padding: 10px;">#13</td>
+        <td style="padding: 10px;"><code>thinking:{type:'adaptive'}</code> 禁用思考</td>
+        <td style="padding: 10px;">用 <code>thinking:{type:'enabled',budgetTokens:10000}</code></td>
+      </tr>
+    </table>
+  </div>
+
+  <a href="/" style="display: inline-block; margin-top: 1rem;">← 返回首页</a>
+</Layout>

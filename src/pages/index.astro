@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="首页">
+  <h1>🚀 我的 AI Skills</h1>
+  <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 2rem;">
+    探索 AI 驱动的创作能力和智能工具集
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="badge">📄</span>
+      <h2>Paper Skill</h2>
+      <p>处理学术论文的 AI 助手，支持 PDF/DOCX 论文的摘要、分析和问答。</p>
+      <a href="/skills/paper">了解更多 →</a>
+    </div>
+
+    <div class="card">
+      <span class="badge">🤖</span>
+      <h2>GLM Agent SDK</h2>
+      <p>完整的 TypeScript SDK 参考，支持 query、hooks、subagents、MCP 等功能。</p>
+      <a href="/skills/glm-agent-sdk">了解更多 →</a>
+    </div>
+
+    <div class="card">
+      <span class="badge">🔄</span>
+      <h2>递归自我升级</h2>
+      <p>Skills 具备自动化的递归升级机制，保持与最新 API 同步。</p>
+      <a href="/skills/recursive-update">了解更多 →</a>
+    </div>
+  </div>
+
+  <h2 style="margin-top: 3rem;">📚 最新作品</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>2025 AI 论文总结</h3>
+      <p>Nature、Science 顶级期刊的三篇突破性 AI 论文概览。</p>
+      <a href="/papers-2025">阅读全文 →</a>
+    </div>
+
+    <div class="card">
+      <h3>Skills 升级系统</h3>
+      <p>基于 GLM Agent SDK 的自动维护和递归升级机制。</p>
+      <a href="/works/upgrade-system">查看详情 →</a>
+    </div>
+  </div>
+</Layout>
